@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Hlavni stranka{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <h2>Vitejte v aplikaci Flask</h2>
+
+    <p>
+        Tato ukazkova aplikace demonstruje:
+    </p>
+
+    <ul>
+        <li>routing ve Flasku</li>
+        <li>templaty Jinja2</li>
+        <li>praci s CSS</li>
+        <li>layout stranky</li>
+    </ul>
+
+    <button>Ukazkove tlacitko</button>
+
+</section>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>HTML</h3>
+        <p>Struktura webove stranky.</p>
+    </div>
+
+    <div class="card">
+        <h3>CSS</h3>
+        <p>Stylovani a vzhled aplikace.</p>
+    </div>
+
+    <div class="card">
+        <h3>Flask</h3>
+        <p>Backend framework pro Python.</p>
+    </div>
+
+</div>
+
+{% endblock %}

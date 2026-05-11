@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Studenti{% endblock %}
+
+{% block content %}
+
+<h2>Seznam studentu</h2>
+
+<table>
+
+    <thead>
+        <tr>
+            <th>Jmeno</th>
+            <th>Trida</th>
+            <th>Vysledek</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+    {% for student in students %}
+
+        <tr>
+            <td>{{ student.name }}</td>
+            <td>{{ student.class }}</td>
+            <td>{{ student.result }}</td>
+        </tr>
+
+    {% endfor %}
+
+    </tbody>
+
+</table>
+
+{% endblock %}

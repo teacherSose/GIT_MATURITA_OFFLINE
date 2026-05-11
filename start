@@ -1,0 +1,29 @@
+#!/bin/bash
+
+BASE_DIR="$(cd "$(dirname "$0")" && pwd)"
+
+echo $BASE_DIR
+
+echo "Aktivuji virtualni prostredi..."
+
+source "$BASE_DIR/.venv/bin/activate"
+
+
+echo "Startuji CSS app..."
+
+cd "$BASE_DIR/css_app" || exit
+
+nohup python app.py > css_app.log 2>&1 &
+
+
+echo "Startuji REST API..."
+
+cd "$BASE_DIR/spacex_api" || exit
+
+nohup python app.py > spacex_api.log 2>&1 &
+
+
+echo ""
+echo "Aplikace spusteny:"
+echo "Web: http://127.0.0.1:5000"
+echo "API: http://127.0.0.1:5010"

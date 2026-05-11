@@ -1,0 +1,22 @@
+#!/bin/bash
+
+echo "Cistim porty 5000 a 5010..."
+
+# funkce pro zabiti procesu na portu
+kill_port () {
+    PORT=$1
+
+    PID=$(lsof -t -i :$PORT)
+
+    if [ -n "$PID" ]; then
+        echo "Port $PORT pouziva PID $PID -> ukoncuji..."
+        kill -9 $PID
+    else
+        echo "Port $PORT je volny."
+    fi
+}
+
+kill_port 5000
+kill_port 5010
+
+echo "Hotovo."
