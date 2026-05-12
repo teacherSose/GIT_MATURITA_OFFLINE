@@ -16,14 +16,20 @@ cd "$BASE_DIR/css_app" || exit
 nohup python app.py > css_app.log 2>&1 &
 
 
-echo "Startuji REST API..."
+echo "Startuji REST API SpaceX..."
 
 cd "$BASE_DIR/spacex_api" || exit
 
 nohup python app.py > spacex_api.log 2>&1 &
 
+echo "Startuji REST API Sun..."
+
+cd "$BASE_DIR/sun_api" || exit
+
+nohup python app.py > sun_api.log 2>&1 &
 
 echo ""
 echo "Aplikace spusteny:"
 echo "Web: http://127.0.0.1:5000"
-echo "API: http://127.0.0.1:5010"
+echo "API SpaceX: http://127.0.0.1:5010"
+echo "API Sun: http://127.0.0.1:5020"

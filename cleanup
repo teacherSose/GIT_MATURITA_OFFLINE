@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "Cistim porty 5000 a 5010..."
+echo "Cistim porty 5000, 5010, 5020..."
 
 # funkce pro zabiti procesu na portu
 kill_port () {
@@ -18,5 +18,6 @@ kill_port () {
 
 kill_port 5000
 kill_port 5010
+kill_port 5020
 
 echo "Hotovo."
